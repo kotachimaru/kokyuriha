@@ -8,7 +8,8 @@
 // どれか1本を開くと他のアプリのキャッシュまで巻き添えで消えていた。
 // そのため名前をアプリごとに分け、削除も自分の分だけに限定している。
 const CACHE_PREFIX = 'kokyuriha-';
-const CACHE_NAME = CACHE_PREFIX + 'v1';
+// 2026-12-04 全315問の誤答を書き直した（選択肢の文字数で正解が分かる問題を解消）ため世代を上げる。
+const CACHE_NAME = CACHE_PREFIX + 'v2';
 
 self.addEventListener('install', function (e) {
   self.skipWaiting();
